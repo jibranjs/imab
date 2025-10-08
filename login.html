@@ -1,18 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IMAB</title>
     <!-- Tailwind CDN -->
-
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Iconify CDN -->
-
     <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <!-- Js File-->
+    <script src="script.js" defer></script>
 </head>
-
 <body>
     <section>
         <div class="max-w-[1280px] mx-auto h-[100vh] justify-center flex items-center">
@@ -20,34 +18,26 @@
             <div class="flex flex-col bg-[#D9D9D9] px-[42px] py-[75px] w-[600px]">
                 <h1 class="text-4xl text-center mb-4">My IMAB</h1>
 
-                <!-- Employee Id  -->
+                <form id="loginForm">
+                    <div class="flex flex-col"> 
+                        <label class="text-md mb-1">Employee Id</label>
+                        <input type="number" id="employeeId" placeholder="Enter Employee id" class="px-4 py-3 mb-4 outline-none" required>
+                    </div>
 
-                <label class="text-md mb-1">Employee Id</label>
-                <input type="number" placeholder="Enter Employee id" class="px-4 py-3 mb-4  outline-none">
+                    <div class="flex flex-col">
+                        <label class="text-md mb-1">Password</label>
+                        <input type="password" id="password" placeholder="Enter password" class="px-4 py-3 mb-5 outline-none" required>
+                    </div>
 
-                <!-- Password -->
-
-                <label class="text-md mb-1">Password</label>
-                <input type="password" placeholder="Enter password" class="px-4 py-3 mb-5 outline-none">
-
-                <!-- Login Button -->
-                <button class="bg-[#228AE5] text-white py-3">
-                    <a href="details.html" class="py-3 px-20 ">Login</a>
-                </button>
-
-
+                    <button type="submit" class="bg-[#228AE5] text-white py-3 w-full">
+                        Login
+                    </button>
+                </form>
 
                 <!-- Error -->
-
-                <p class="bg-[#FF0000] text-xl text-white py-2 px-4 mt-4 hidden">Error</p>
-
-
+                <div id="errorMessage" class="error-message mt-4 bg-red-500 text-white p-4 hidden"></div>
             </div>
-
         </div>
     </section>
-
-
 </body>
-
 </html>
