@@ -18,11 +18,11 @@
         }
         window.onload = function() {
             document.querySelector('h1').textContent = `Welcome ${employeeData.name}`;
-            document.querySelector('h2:nth-of-type(2)').textContent = employeeData.id;
-            document.querySelector('h2:nth-of-type(3)').textContent = employeeData.role;
-            document.querySelector('h2:nth-of-type(4)').textContent = employeeData.salary;
-            document.querySelector('h2:nth-of-type(5)').textContent = employeeData.monthlyHours;
-            document.querySelector('h2:nth-of-type(6)').textContent = employeeData.hourlyRate + 'Rs';
+            document.querySelector('.employeeId').textContent = employeeData.id;
+            document.querySelector('.employeeRole').textContent = employeeData.role;
+            document.querySelector('.salary').textContent = employeeData.salary;
+            document.querySelector('.monthlyHours').textContent = employeeData.monthlyHour;
+            document.querySelector('.hourlyRate').textContent = employeeData.hourlyRate + 'Rs';
         }
     </script>
 </head>
@@ -38,14 +38,14 @@
 
                 <div class="bg-white px-4 py-2">
                     <p class="text-[#404040]">Employee Id</p>
-                    <h2 class="text-3xl font-semibold">0</h2>
+                    <h2 class="employeeId text-3xl font-semibold">0</h2>
                 </div>
 
                 <!-- Employee Role -->
 
                 <div class="bg-white px-4 py-2">
                     <p class="text-[#404040]">Employee Role</p>
-                    <h2 class="text-3xl font-semibold">Role</h2>
+                    <h2 class="employeeRole text-3xl font-semibold">Role</h2>
                 </div>
 
                 <!-- Salary details -->
@@ -54,17 +54,17 @@
 
                 <div class="bg-white px-4 py-2">
                     <p class="text-[#404040]">Salary</p>
-                    <h2 class="text-3xl font-semibold">0</h2>
+                    <h2 class="text-3xl salary font-semibold">0</h2>
                 </div>
 
                 <div class="bg-white px-4 py-2">
                     <p class="text-[#404040]">Monthly Hours</p>
-                    <h2 class="text-3xl font-semibold">0</h2>
+                    <h2 class="text-3xl monthlyHours font-semibold">200</h2>
                 </div>
 
                 <div class="bg-white px-4 py-2">
                     <p class="text-[#404040]">Hourly rate</p>
-                    <h2 class="text-3xl font-semibold ">350Rs</h2>
+                    <h2 class="text-3xl hourlyRate font-semibold ">350Rs</h2>
                 </div>
             </div>
 
